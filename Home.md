@@ -1,4 +1,4 @@
-- [[그라운드 룰]](https://github.com/sanhee/java-was/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0---2021.07)
+- [그라운드 룰](https://github.com/sanhee/java-was/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0---2021.07)
 
 - [협업 페이지](https://www.notion.so/sanhee/HTTP-Web-Server-8e680c92aa3641f79293c51bfc823c93)
 
