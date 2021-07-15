@@ -4,4 +4,4 @@
 
 - [데일리 스크럼](https://www.notion.so/sanhee/07326c642c514d058adf14317094f559?v=cfbf6b03879e4267b3b3fbbf2d5bfb26)
 
-- [트러블 슈팅](https://www.notion.so/sanhee/9dfa19ed60d945b989779ba29270bf3c?v=f78017c033994c328da47f7f7df7d7f6)
+- [트러블 슈팅](https://www.notion.so/sanhee/c27b9876874a4e91961979fc168377fb?v=c5ae53d02100444290bc99422838ea64)
